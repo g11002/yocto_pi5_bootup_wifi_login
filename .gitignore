@@ -1,0 +1,53 @@
+# ----- Build directories -----
+/build*/
+
+# ----- Yocto/OE build artifacts -----
+downloads/
+sstate-cache/
+bitbake-cookerdaemon.log
+cache/
+tmp/
+tmp-*/
+*.do_*
+*.siginfo
+*.sigdata
+*.lock
+pstage/
+pyshtables.py
+
+# ----- Build logs -----
+# *.log
+
+# ----- Python bytecode -----
+*.pyc
+*.pyo
+__pycache__/
+
+# ----- Toaster -----
+_toaster_clones/
+toaster.sqlite
+
+# ----- Poky upstream (managed as submodule or external) -----
+# Uncomment the line below if poky/ is pulled in externally and not part of your repo
+# /poky/
+
+# ----- Third-party meta layers (uncomment if managed externally) -----
+# /meta-openembedded/
+# /meta-raspberrypi/
+
+# ----- repo tool -----
+.repo/
+
+# ----- Editor / IDE files -----
+*.swp
+*.orig
+*.rej
+*~
+.vscode/
+.idea/
+*.kate-swp
+.*.sw?
+
+# ----- OS generated files -----
+.DS_Store
+Thumbs.db
